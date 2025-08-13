@@ -1,0 +1,181 @@
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.font-geist-mono {
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Stat cards */
+.stat-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.stat-card {
+    background-color: #f9fafb;
+    border: 1px solid #f3f4f6;
+    border-radius: 0.5rem;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+    flex: 1;
+}
+
+/* Timeline styles */
+.timeline-event {
+    position: relative;
+    padding-left: 2.5rem;
+    padding-bottom: 2rem;
+}
+
+.timeline-event:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #3b82f6;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px #3b82f6;
+    z-index: 1;
+}
+
+.timeline-date {
+    font-weight: 500;
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+    color: #3b82f6;
+}
+
+.timeline-content {
+    border: 1px solid #f3f4f6;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    background-color: #f9fafb;
+}
+
+.timeline-content p {
+    color: #4b5563;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+/* Country cards */
+.country-card {
+    border: 1px solid #f3f4f6;
+    border-radius: 0.5rem;
+    padding: 1.25rem;
+    background-color: #f9fafb;
+    transition: all 0.2s ease;
+}
+
+.country-card:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border-color: #e5e7eb;
+}
+
+/* Map styling */
+.country-reaction-map {
+    background-color: #f9fafb;
+}
+
+.country {
+    fill: #e5e7eb;
+    stroke: #fff;
+    stroke-width: 0.5;
+    transition: fill 0.3s ease;
+}
+
+.country:hover {
+    fill: #93c5fd;
+    cursor: pointer;
+}
+
+.country.retaliation {
+    fill: #ef4444;
+}
+
+.country.threatened {
+    fill: #f59e0b;
+}
+
+.country.concerned {
+    fill: #3b82f6;
+}
+
+.country.neutral {
+    fill: #9ca3af;
+}
+
+.country.supportive {
+    fill: #10b981;
+}
+
+/* Dark mode */
+.dark {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+.dark header {
+    background-color: #111827;
+    border-color: #1f2937;
+}
+
+.dark .stat-card,
+.dark .timeline-content,
+.dark .country-card {
+    background-color: #1f2937;
+    border-color: #374151;
+}
+
+.dark footer {
+    background-color: #111827;
+    border-color: #1f2937;
+}
+
+.dark .border-gray-100 {
+    border-color: #1f2937;
+}
+
+.dark .bg-gray-50 {
+    background-color: #1f2937;
+}
+
+.dark .text-gray-600, 
+.dark .text-gray-500,
+.dark .text-gray-400 {
+    color: #9ca3af;
+}
+
+.dark canvas {
+    filter: invert(0.85) hue-rotate(180deg);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .stat-card {
+        min-width: 130px;
+    }
+    
+    .timeline-event {
+        padding-left: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .stat-card-container {
+        flex-direction: column;
+    }
+    
+    .stat-card {
+        width: 100%;
+    }
+}

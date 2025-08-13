@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Trump's Tariff Policy Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.0.1/build/global/luxon.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-luxon@1.0.0"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-white text-gray-900 font-sans overflow-x-hidden">
+    <header class="border-b border-gray-100 sticky top-0 bg-white z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-medium">Global Impact of Trump's Tariff Policies</h1>
+            <div class="flex items-center gap-4">
+                <button id="dark-mode-toggle" class="p-2 rounded-full hover:bg-gray-100 transition-colors">
+                    <i data-lucide="sun" class="h-5 w-5"></i>
+                </button>
+                <button class="text-xs px-2.5 py-1.5 border border-gray-200 rounded-md hover:bg-gray-50 transition-colors font-geist-mono">
+                    <span class="flex items-center gap-1">
+                        <i data-lucide="share" class="h-3.5 w-3.5"></i>
+                        Share
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <section class="mb-12">
+            <div class="max-w-4xl">
+                <h2 class="text-3xl font-semibold mb-4">Understanding Trump's 2025 Tariff Policies</h2>
+                <p class="text-gray-600 mb-8 text-lg">
+                    In April 2025, former President Donald Trump implemented sweeping tariff policies that sent shockwaves through the global economy. This analysis explores the policy details, international reactions, and potential economic impacts.
+                </p>
+
+                <div class="stat-card-container flex flex-wrap gap-4 mb-8">
+                    <div class="stat-card">
+                        <span class="text-4xl font-bold">10%</span>
+                        <span class="text-sm text-gray-500">Base tariff rate applied to most countries</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="text-4xl font-bold">34%</span>
+                        <span class="text-sm text-gray-500">Tariff rate on Chinese imports</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="text-4xl font-bold">$5T</span>
+                        <span class="text-sm text-gray-500">S&P 500 market value loss</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="text-4xl font-bold">22.5%</span>
+                        <span class="text-sm text-gray-500">Highest average tariff rate since 1909</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-2xl font-semibold mb-6">Tariff Policy Overview</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <div class="border border-gray-100 rounded-lg p-6 bg-gray-50">
+                    <h3 class="text-lg font-medium mb-4">Reciprocal Tariff Policy</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Base Rate:</strong> 10% tariff on all imports, with higher rates for specific countries
+                                <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Legal Basis:</strong> International Emergency Economic Powers Act (IEEPA)
+                                <a href="https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-declares-national-emergency-to-increase-our-competitive-edge-protect-our-sovereignty-and-strengthen-our-national-and-economic-security/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Implementation:</strong> Declared national emergency on April 2, 2025, with tariffs effective April 5
+                                <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Goal:</strong> Rebalance global trade flows and redirect manufacturing to the United States
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="border border-gray-100 rounded-lg p-6 bg-gray-50">
+                    <h3 class="text-lg font-medium mb-4">Border Security Tariff</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Targeted:</strong> 25% tariff on Canada and Mexico, 10% on China (announced February 2025)
+                                <a href="https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Exceptions:</strong> Lower 10% tariff on Canadian energy resources
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>Purpose:</strong> Address illegal immigration and drug trafficking, including fentanyl
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-5 w-5 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <div>
+                                <strong>USMCA Compliance:</strong> Non-compliant goods face higher tariffs than compliant ones
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mb-12">
+                <h3 class="text-xl font-medium mb-4">Country-Specific Tariff Rates</h3>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full border border-gray-200 rounded-lg">
+                        <thead>
+                            <tr class="bg-gray-50 border-b border-gray-200">
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Country/Region</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Tariff Rate</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">Most Countries</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">10%</td>
+                                <td class="px-6 py-4 text-sm">Base reciprocal tariff rate</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">China</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">34%</td>
+                                <td class="px-6 py-4 text-sm">Combined with previous 20% tariffs</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">European Union</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">20%</td>
+                                <td class="px-6 py-4 text-sm">Higher than baseline due to trade deficit</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">Vietnam</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">46%</td>
+                                <td class="px-6 py-4 text-sm">One of the highest rates imposed</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">Cambodia</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">49%</td>
+                                <td class="px-6 py-4 text-sm">Highest reciprocal tariff rate</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">Taiwan</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">32%</td>
+                                <td class="px-6 py-4 text-sm">Despite close political relations</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">Canada & Mexico</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm">25%</td>
+                                <td class="px-6 py-4 text-sm">Non-USMCA compliant goods; 10% on energy/potash</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-xs text-gray-500 mt-2">
+                    Sources: <a href="https://www.theguardian.com/us-news/2025/apr/03/donald-trump-global-trade-tariff-rates-by-country-breakdown-asia" class="text-blue-600" target="_blank" rel="noopener noreferrer">The Guardian</a>, 
+                    <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600" target="_blank" rel="noopener noreferrer">White House</a>
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-medium mb-4">Exempted Products</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="border border-gray-100 rounded-lg p-5 bg-gray-50">
+                        <h4 class="font-medium mb-3">Energy & Raw Materials</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Crude oil & petroleum products
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Pharmaceuticals
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Uranium & titanium
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Timber & lumber
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Semiconductors
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Copper & other essential metals
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="border border-gray-100 rounded-lg p-5 bg-gray-50">
+                        <h4 class="font-medium mb-3">Previously Taxed Items</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Steel (already under 25% Section 232 tariffs)
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Aluminum
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Vehicles & trucks
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Automotive parts
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="circle" class="h-3 w-3 text-gray-400"></i>
+                                Goods in transit before April 5 (51-day grace period)
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-500 mt-2">
+                    Source: <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600" target="_blank" rel="noopener noreferrer">Reuters</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-2xl font-semibold mb-6">Policy Timeline</h2>
+            
+            <div class="relative">
+                <div class="absolute left-0 top-0 bottom-0 w-px bg-gray-200 ml-6"></div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">February 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">Border Security Tariffs Announced</h4>
+                        <p>Trump announces 25% tariffs on Canada/Mexico and 10% on China, citing border security concerns</p>
+                        <a href="https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">April 2, 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">Reciprocal Tariff Executive Order</h4>
+                        <p>Trump signs executive order declaring national emergency and implementing reciprocal tariff policy</p>
+                        <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">April 5, 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">10% Base Tariff Implemented</h4>
+                        <p>Basic 10% tariff goes into effect for most countries, markets begin to react</p>
+                        <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">April 9, 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">Country-Specific Higher Rates Begin</h4>
+                        <p>Higher tariff rates for specific countries commence, including 34% for China, 20% for EU</p>
+                        <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">April 10, 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">China Retaliates</h4>
+                        <p>China announces 34% retaliatory tariffs on all US goods, effective immediately</p>
+                        <a href="https://www.cnbc.com/2025/04/05/china-says-market-has-spoken-after-trump-tariffs-spark-stocks-rout.html" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">April, 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">Market Reaction</h4>
+                        <p>S&P 500 loses $5 trillion in market value as global markets react to the tariff policies</p>
+                        <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+                
+                <div class="timeline-event">
+                    <div class="timeline-date">May 27, 2025</div>
+                    <div class="timeline-content">
+                        <h4 class="font-medium">Grace Period Ends</h4>
+                        <p>51-day transitional period ends for goods that were in transit before April 5</p>
+                        <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600 text-xs" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-2xl font-semibold mb-6">International Reactions</h2>
+            
+            <div class="mb-8">
+                <h3 class="text-xl font-medium mb-4">Global Response Map</h3>
+                <div class="border border-gray-100 rounded-lg overflow-hidden bg-white">
+                    <div class="country-reaction-map h-96 relative">
+                        <svg id="world-map" class="w-full h-full" viewBox="0 0 1000 500"></svg>
+                        <div id="map-tooltip" class="absolute hidden bg-white shadow-lg rounded-md p-3 text-sm border border-gray-200 max-w-xs z-10">
+                            <h4 class="font-medium text-base mb-1"></h4>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-500 mt-2">
+                    Map shows reactions from major economies to Trump's tariff policies. Hover over countries for details.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="country-card" data-country="China">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-red-600 flex items-center justify-center text-white font-bold">CN</div>
+                        <h3 class="text-lg font-medium">China</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Retaliation:</strong> 34% tariffs on all US goods</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Export Controls:</strong> New restrictions on rare earth elements</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Blacklist:</strong> 11 US entities added to "unreliable entities" list</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="message-square" class="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Statement:</strong> Called for "equal consultation," saying "market has spoken"</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.cnbc.com/2025/04/05/china-says-market-has-spoken-after-trump-tariffs-spark-stocks-rout.html" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+
+                <div class="country-card" data-country="European Union">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold">EU</div>
+                        <h3 class="text-lg font-medium">European Union</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Counter-tariffs:</strong> Preparing €26B ($28.4B) in retaliatory tariffs</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Digital Tax:</strong> Considering digital services tax on US tech giants</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="message-square" class="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>EU Commission:</strong> von der Leyen called tariffs "major blow to world economy"</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="users" class="h-4 w-4 text-purple-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Internal Division:</strong> Some member states cautious about retaliation</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.theguardian.com/us-news/2025/apr/03/donald-trump-global-trade-tariff-rates-by-country-breakdown-asia" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+
+                <div class="country-card" data-country="Canada">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-red-500 flex items-center justify-center text-white font-bold">CA</div>
+                        <h3 class="text-lg font-medium">Canada</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Auto Tariffs:</strong> 25% on non-CUSMA compliant US vehicles</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-triangle" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Parts Tariffs:</strong> 25% on non-Canadian/Mexican components in CUSMA vehicles</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="dollar-sign" class="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Support Package:</strong> All tariff revenue to support Canadian auto workers</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="message-square" class="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>PM Statement:</strong> Mark Carney vowed to counter tariffs to protect workers</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.pm.gc.ca/en/news/news-releases/2025/04/03/canada-announces-new-countermeasures-response-tariffs-from-united-states" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+
+                <div class="country-card" data-country="Mexico">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-green-600 flex items-center justify-center text-white font-bold">MX</div>
+                        <h3 class="text-lg font-medium">Mexico</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="thumbs-up" class="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Cautious Response:</strong> Taking "calm" approach, avoiding retaliation</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="thumbs-up" class="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>USMCA Protection:</strong> Celebrating exemption from general tariffs</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="briefcase" class="h-4 w-4 text-gray-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Industry Impact:</strong> Stellantis suspended production at Toluca plant</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="trending-up" class="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Trade Position:</strong> Remains largest US trading partner, peso relatively stable</span>
+                        </li>
+                    </ul>
+                    <a href="https://apnews.com/article/mexico-us-tariffs-trump-stellantis-90a6964f4386f8a002b3f46a16c0f221" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="country-card" data-country="Japan">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center text-white font-bold">JP</div>
+                        <h3 class="text-lg font-medium">Japan</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="message-square" class="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Official Statement:</strong> Expressed "disappointment" over tariffs</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="thumbs-up" class="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Investment Pledge:</strong> PM Kishida promised to increase US investment to $1T</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="calculator" class="h-4 w-4 text-purple-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Economic Impact:</strong> 24% tariff estimated to reduce Japan's GDP by 0.6%</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.reuters.com/world/japan/japan-says-it-is-leaving-all-options-open-against-trumps-tariffs-2025-04-03/" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+
+                <div class="country-card" data-country="South Korea">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center text-white font-bold">KR</div>
+                        <h3 class="text-lg font-medium">South Korea</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="alert-circle" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Political Crisis:</strong> Transition after President Yoon's impeachment</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="message-square" class="h-4 w-4 text-blue-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Acting President:</strong> Han Duck-soo promised "full efforts" to address tariffs</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="calendar" class="h-4 w-4 text-gray-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Election Impact:</strong> Tariffs to dominate upcoming presidential election</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.reuters.com/world/asia-pacific/leaderless-south-korea-trumps-tariffs-will-overshadow-snap-election-2025-04-04/" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+
+                <div class="country-card" data-country="United Kingdom">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-8 h-8 rounded-full bg-blue-800 flex items-center justify-center text-white font-bold">UK</div>
+                        <h3 class="text-lg font-medium">United Kingdom</h3>
+                    </div>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="clipboard-list" class="h-4 w-4 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Contingency Planning:</strong> Creating product list for potential retaliation</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="users" class="h-4 w-4 text-purple-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Coordination:</strong> PM Starmer in contact with other world leaders</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i data-lucide="briefcase" class="h-4 w-4 text-gray-500 mt-0.5 flex-shrink-0"></i>
+                            <span><strong>Auto Industry:</strong> Jaguar Land Rover suspended US shipments for one month</span>
+                        </li>
+                    </ul>
+                    <a href="https://www.aljazeera.com/news/2025/4/5/trumps-10-percent-tariff-takes-effect-raising-fears-of-global-trade-war" class="text-blue-600 text-xs mt-3 block" target="_blank" rel="noopener noreferrer">Source</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-2xl font-semibold mb-6">Economic Impact Analysis</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                <div>
+                    <h3 class="text-xl font-medium mb-4">Global Economic Effects</h3>
+                    <div class="border border-gray-100 rounded-lg overflow-hidden bg-white p-6 h-full">
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="trending-down" class="h-5 w-5 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Trade Volume:</strong> WTO estimates 1% decline in global trade volume
+                                    <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="trending-down" class="h-5 w-5 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Recession Risk:</strong> JPMorgan raised global recession risk from 30% to 40%
+                                    <a href="https://www.reuters.com/markets/us-starts-collecting-trumps-new-10-tariff-smashing-global-trade-norms-2025-04-05/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="alert-triangle" class="h-5 w-5 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>IMF Warning:</strong> Tariffs likely to suppress growth and fuel inflation
+                                    <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="alert-triangle" class="h-5 w-5 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Supply Chain Disruption:</strong> Breakdown of chains that kept consumer prices stable
+                                    <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="alert-triangle" class="h-5 w-5 text-amber-500 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Debt Concerns:</strong> Weaker economies may struggle to service record $318T in debt
+                                    <a href="https://www.whitehouse.gov/presidential-actions/2025/04/regulating-imports-with-a-reciprocal-tariff-to-rectify-trade-practices-that-contribute-to-large-and-persistent-annual-united-states-goods-trade-deficits/" class="text-blue-600 text-xs ml-1" target="_blank" rel="noopener noreferrer">[Source]</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-medium mb-4">Financial Market Response</h3>
+                    <div class="border border-gray-100 rounded-lg overflow-hidden bg-white p-4">
+                        <div class="h-80 mb-4">
+                            <canvas id="marketChart"></canvas>
+                        </div>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="trending-down" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                <span><strong>Equity Markets:</strong> S&P 500 lost $5T in market value</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="trending-down" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                <span><strong>Commodities:</strong> Oil and commodity prices fell sharply</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i data-lucide="trending-up" class="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0"></i>
+                                <span><strong>Safe Havens:</strong> Investors fled to government bonds</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-medium mb-4">US Economic Impact</h3>
+                    <div class="border border-gray-100 rounded-lg p-6">
+                        <div class="h-80 mb-6">
+                            <canvas id="usImpactChart"></canvas>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            <div>
+                                <p class="font-medium">Short-term effects:</p>
+                                <ul class="space-y-1 mt-2">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="trending-down" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                        <span>Imports down 25% ($800B)</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="trending-up" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                        <span>Consumer prices up 2.3%</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="dollar-sign" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                        <span>$3,800 cost per household</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <p class="font-medium">Long-term projections:</p>
+                                <ul class="space-y-1 mt-2">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="trending-down" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                        <span>GDP growth down 0.9 points</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="trending-down" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                        <span>Economy 0.6% smaller</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="dollar-sign" class="h-4 w-4 text-red-500 mt-0.5 flex-shrink-0"></i>
+                                        <span>$180B annual loss</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-4">
+                            Sources: <a href="https://www.nytimes.com/interactive/2025/04/04/upshot/trump-tariffs-reciprocal.html" class="text-blue-600" target="_blank" rel="noopener noreferrer">The New York Times</a>,
+                            <a href="https://taxfoundation.org/research/all/federal/trump-tariffs-trade-war/" class="text-blue-600" target="_blank" rel="noopener noreferrer">Tax Foundation</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-medium mb-4">Consumer Price Impact</h3>
+                    <div class="border border-gray-100 rounded-lg overflow-hidden bg-white p-6">
+                        <div class="mb-6 h-80">
+                            <canvas id="priceImpactChart"></canvas>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="border border-gray-100 rounded-lg p-4 bg-gray-50">
+                                <h4 class="text-sm font-medium mb-2">Income Distribution Effect</h4>
+                                <p class="text-sm text-gray-600">Tariffs are regressive, affecting lower-income households disproportionately. Average after-tax income reduction of 1.9%.</p>
+                                <a href="https://budgetlab.yale.edu/research/where-we-stand-fiscal-economic-and-distributional-effects-all-us-tariffs-enacted-2025-through-april" class="text-blue-600 text-xs mt-2 block" target="_blank" rel="noopener noreferrer">Source: Yale Budget Lab</a>
+                            </div>
+                            <div class="border border-gray-100 rounded-lg p-4 bg-gray-50">
+                                <h4 class="text-sm font-medium mb-2">Tax Impact</h4>
+                                <p class="text-sm text-gray-600">Equivalent to $1,900+ tax increase per US household. Tariff rate at 22.5%, highest since 1909.</p>
+                                <a href="https://taxfoundation.org/research/all/federal/trump-tariffs-trade-war/" class="text-blue-600 text-xs mt-2 block" target="_blank" rel="noopener noreferrer">Source: Tax Foundation</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-medium mb-4">Policy Debate</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="border border-gray-100 rounded-lg p-6 bg-gray-50">
+                        <h4 class="font-medium mb-3 text-green-700">Supporting Arguments</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="h-5 w-5 text-green-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Trade Balance:</strong> Addressing the $1.2T annual trade deficit
+                                    <p class="text-sm text-gray-600 mt-1">Administration argues tariffs will correct trade imbalances that have persisted for decades</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="h-5 w-5 text-green-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Manufacturing Reshoring:</strong> Encouraging production return to US
+                                    <p class="text-sm text-gray-600 mt-1">Policy aims to rebuild domestic manufacturing capacity and create jobs</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="h-5 w-5 text-green-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Economic Growth:</strong> Claims of $728B growth and 2.8M new jobs
+                                    <p class="text-sm text-gray-600 mt-1">2024 economic analysis suggested 10% global tariff would boost economy</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check-circle" class="h-5 w-5 text-green-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>National Security:</strong> Protecting economic sovereignty
+                                    <p class="text-sm text-gray-600 mt-1">Administration frames tariffs as essential for economic security</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="border border-gray-100 rounded-lg p-6 bg-gray-50">
+                        <h4 class="font-medium mb-3 text-red-700">Critical Arguments</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x-circle" class="h-5 w-5 text-red-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Inflation Concerns:</strong> Higher prices for consumer goods
+                                    <p class="text-sm text-gray-600 mt-1">Economists warn tariffs will push prices higher across many categories</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x-circle" class="h-5 w-5 text-red-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Regressive Impact:</strong> Greater burden on lower-income households
+                                    <p class="text-sm text-gray-600 mt-1">Analysis shows tariffs act as regressive tax, disproportionately affecting poorer families</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x-circle" class="h-5 w-5 text-red-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Global Trade War:</strong> Risk of escalating retaliation
+                                    <p class="text-sm text-gray-600 mt-1">China, EU, and others have announced or preparing retaliatory measures</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="x-circle" class="h-5 w-5 text-red-600 mt-0.5 flex-shrink-0"></i>
+                                <div>
+                                    <strong>Growth Impediment:</strong> Predictions of slower economic growth
+                                    <p class="text-sm text-gray-600 mt-1">Projections show 0.9 percentage point reduction in GDP growth rate</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-50 border-t border-gray-100 py-6">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <p class="text-sm text-gray-500 mb-4 md:mb-0">
+                    Data sources: White House, Reuters, CNBC, The New York Times, Tax Foundation, Yale Budget Lab
+                </p>
+                <p class="text-sm text-gray-500">
+                    Built with <a href="https://flowith.net" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">Flowith Oracle</a>
+                </p>
+            </div>
+            <div class="mt-4 text-xs text-gray-400">
+                <p>Last updated: May 2025 | This analysis represents factual reporting of international trade policies and their potential impacts.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener("wheel", (e)=> {
+          const isPinching = e.ctrlKey
+          if(isPinching) e.preventDefault()
+        }, { passive: false })
+        
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
